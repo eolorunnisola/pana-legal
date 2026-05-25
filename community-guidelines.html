@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#05070C" />
+  <meta name="description" content="Pana Community Guidelines — the kind of community we want to build and the lines that don't get crossed." />
+  <title>Community Guidelines · Pana</title>
+  <style>
+    :root {
+      --bg: #05070C;
+      --surface: #10141C;
+      --card: #0D1018;
+      --border: rgba(210, 218, 232, 0.08);
+      --border-active: rgba(210, 218, 232, 0.16);
+      --text: #E2E6EF;
+      --text-secondary: #929AAB;
+      --text-muted: #5E6878;
+      --primary: #1B9E84;
+      --accent: #C96B42;
+      --ring: rgba(27, 158, 132, 0.18);
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+    .nav {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 20px 24px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+    .nav a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      margin-left: 16px;
+    }
+    .nav a:hover { color: var(--primary); }
+    .brand {
+      font-weight: 800;
+      color: var(--text);
+      letter-spacing: 0.4px;
+      text-decoration: none;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 32px 24px 72px;
+    }
+    .hero {
+      text-align: center;
+      padding: 24px 0 32px;
+    }
+    .hero-icon {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 12px;
+      background: linear-gradient(135deg, rgba(27,158,132,0.22), rgba(26,95,120,0.12));
+      font-size: 30px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: -0.3px;
+    }
+    .intro {
+      color: var(--text-secondary);
+      font-size: 15px;
+      max-width: 540px;
+      margin: 0 auto;
+      line-height: 1.5;
+    }
+    .effective {
+      display: inline-block;
+      margin-top: 12px;
+      font-size: 12px;
+      color: var(--text-muted);
+      letter-spacing: 0.4px;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin-top: 16px;
+    }
+    section h2 {
+      margin: 0 0 10px;
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--text);
+      letter-spacing: -0.1px;
+    }
+    section p {
+      margin: 0 0 10px;
+      color: var(--text-secondary);
+      font-size: 15px;
+      line-height: 1.6;
+    }
+    section p:last-child { margin-bottom: 0; }
+    ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    ul li {
+      position: relative;
+      padding: 6px 0 6px 18px;
+      color: var(--text-secondary);
+      font-size: 15px;
+      line-height: 1.55;
+    }
+    ul li::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--primary);
+      position: absolute;
+      left: 0;
+      top: 14px;
+    }
+    p + ul, section h2 + ul { margin-top: 6px; }
+    .footer {
+      max-width: 760px;
+      margin: 32px auto 0;
+      padding: 0 24px 32px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 13px;
+      line-height: 1.6;
+    }
+    .footer a { color: var(--text-secondary); text-decoration: none; }
+    .footer a:hover { color: var(--primary); }
+    .ribbon {
+      margin-top: 24px;
+      padding: 14px 18px;
+      border: 1px solid var(--ring);
+      background: rgba(27,158,132,0.06);
+      border-radius: 12px;
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+    @media (max-width: 540px) {
+      h1 { font-size: 24px; }
+      section { padding: 18px; }
+      .nav { font-size: 12px; }
+      .nav a { margin-left: 10px; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <a href="./index.html" class="brand">Pana</a>
+    <div>
+      <a href="./privacy-policy.html">Privacy</a>
+      <a href="./terms-of-service.html">Terms</a>
+      <a href="./community-guidelines.html">Guidelines</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <header class="hero">
+      <div class="hero-icon" aria-hidden="true">🛡️</div>
+      <h1>Community guidelines</h1>
+      <p class="intro">The kind of community we want to build — and the lines that don't get crossed.</p>
+      <div class="effective">Effective May 24, 2026</div>
+    </header>
+
+    <section>
+      <h2>Our promise</h2>
+      <p>Pana is a place for football fans to celebrate the 2026 World Cup together. We want every fan — no matter which nation they support — to feel like they belong here. These Community Guidelines describe what that looks like in practice, and what we will not allow on the platform.</p>
+    </section>
+
+    <section>
+      <h2>Who can use Pana</h2>
+      <p>Pana is for fans aged 13 and up (or the minimum age required by your country, whichever is higher). At signup we ask every new fan to confirm they meet that age requirement before an account is created.</p>
+      <p>If we learn that an account belongs to a younger user, we will remove it. If you come across a profile you believe belongs to a child, report it using the in-app report tools and our moderation team will review it.</p>
+    </section>
+
+    <section>
+      <h2>Be a good supporter</h2>
+      <ul>
+        <li>Cheer hard for your team. Respect rival fans, even after a tough result.</li>
+        <li>Bring the stadium vibe: songs, memories, banter, traditions. Share what makes your community special.</li>
+        <li>Listen to fans whose stories differ from your own. Football is bigger than any single perspective.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Keep it real</h2>
+      <ul>
+        <li>Be yourself. Don't impersonate other fans, players, journalists, or officials.</li>
+        <li>Don't post staged match results, fake injury news, or fabricated quotes.</li>
+        <li>Use clear and accurate match information — if you're not sure about a fact, say so.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>What is not allowed</h2>
+      <p>These behaviors will get content removed and may get an account suspended or banned:</p>
+    </section>
+
+    <section>
+      <h2>Hate, harassment, and threats</h2>
+      <ul>
+        <li>Slurs, dehumanizing language, or attacks based on nationality, race, religion, gender, sexual orientation, disability, or any other identity.</li>
+        <li>Targeted harassment of another fan, including pile-ons in comments or direct messages.</li>
+        <li>Threats of violence, including against players, referees, journalists, or other fans.</li>
+        <li>Doxxing — sharing personal information (address, phone number, workplace) without consent.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Violent and dangerous content</h2>
+      <ul>
+        <li>Glorification of hooliganism, pitch invasions that endanger players, or fan-on-fan violence.</li>
+        <li>Real-world graphic violence, including injuries from stadium incidents.</li>
+        <li>Encouraging others to harm themselves or others.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Sexual content</h2>
+      <ul>
+        <li>Nudity and sexually explicit material are not allowed in posts, profiles, or direct messages.</li>
+        <li>Any sexualized content involving minors — even implied — results in an immediate, permanent ban and reporting to the appropriate authorities.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Spam, scams, and manipulation</h2>
+      <ul>
+        <li>Bulk posting, repetitive promotion, link farms, or coordinated engagement manipulation.</li>
+        <li>Fake tickets, fake merchandise, betting scams, or any other fraudulent activity.</li>
+        <li>Phishing — pretending to be Pana support, FIFA, or a sponsor to steal information.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Intellectual property</h2>
+      <ul>
+        <li>Don't post broadcast match clips you don't have the rights to share. Original fan-captured footage is fine.</li>
+        <li>Don't pass off another fan's photos, videos, or written work as your own.</li>
+        <li>Respect club, league, and federation trademarks.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>How we enforce</h2>
+      <p>When a piece of content is reported, our moderation team reviews it against these Guidelines. Depending on the severity and context, we may:</p>
+      <ul>
+        <li>Remove the post, video, comment, or direct message.</li>
+        <li>Warn the account holder and require them to remove related content.</li>
+        <li>Temporarily restrict an account's ability to post, comment, or send messages.</li>
+        <li>Permanently ban an account for severe or repeated violations.</li>
+        <li>Cooperate with law enforcement when the law requires it.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Reporting content</h2>
+      <p>Every post, video, and comment has a menu (the three dots, or the flag icon on photos and videos). Tap it, choose Report, and pick the reason that best matches the problem. Reports are private — the person you report does not see who flagged the content.</p>
+      <p>If something feels off but doesn't quite fit a category, choose "Something else" and add context. Our reviewers read every report.</p>
+    </section>
+
+    <section>
+      <h2>Appeals</h2>
+      <p>If you believe a moderation decision was made in error, email <a href="mailto:thepanaapp1@gmail.com" style="color:var(--primary);text-decoration:none;font-weight:700;">thepanaapp1@gmail.com</a> with the username of the affected account and a brief explanation. We will re-review and respond.</p>
+    </section>
+
+    <div class="ribbon">Football is at its best when every fan feels welcome. Thank you for helping us keep Pana a place worth supporting.</div>
+  </main>
+
+  <footer class="footer">
+    © <span id="year">2026</span> Pana · <a href="./privacy-policy.html">Privacy</a> · <a href="./terms-of-service.html">Terms</a>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
